@@ -40,6 +40,6 @@ Open the URL displayed in the terminal after the application starts.
 
 * **Documentation**: https://blazor.syncfusion.com/documentation/pivot-table/getting-started
 
-* **Online example**: https://blazor.syncfusion.com/demos/pivot-table/default-functionalities?theme=fluent
+* **Online example**: https://blazor.syncfusion.com/demos/pivot-table/default-functionalities?theme=fluent2
 
 * Watch the video to get started with a Blazor Web Assembly app and add Syncfusion Blazor components to it: https://www.youtube.com/watch?v=zKU580cOqjg
